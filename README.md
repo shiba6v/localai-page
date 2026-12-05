@@ -15,3 +15,8 @@ Edit `index.html` and `site.css`. Update the canonical URL, sitemap and structur
 Support, privacy and terms remain at their existing URLs. This website does not include analytics scripts.
 
 App Store screenshots and app icons belong to their respective rights holders. No open-source license is granted by this repository.
+
+
+## 移転しました（2026-12-06）
+
+このサイトは https://shiba6v.com/localai/ に移りました。ソースは `~/projects/shiba6v.com/sources/localai/` にあります。ここにあるHTMLは、新しいURLへの転送ページです。
